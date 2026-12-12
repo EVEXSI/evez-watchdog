@@ -43,3 +43,6 @@ Thumbs.db
 .vscode/
 .idea/
 *.swp
+
+# Nested old-fleet clones (deleted from disk; leftovers stay untracked)
+repos/
